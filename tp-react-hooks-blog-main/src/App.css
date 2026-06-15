@@ -1,0 +1,144 @@
+/* Styles pour l'application de blog */
+
+/* Transitions douces pour les changements de thème */
+body, 
+.card, 
+.btn, 
+.form-control, 
+.badge {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+/* Hauteur minimale pour assurer une mise en page cohérente */
+.container {
+  min-height: 100vh;
+}
+
+/* Styles pour les cartes de posts */
+.card {
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Styles pour les badges de tags */
+.badge {
+  font-size: 0.75rem;
+  padding: 0.35em 0.65em;
+  transition: background-color 0.2s ease;
+}
+
+.badge:hover {
+  opacity: 0.9;
+  cursor: pointer;
+}
+
+/* Curseur personnalisé pour les éléments cliquables */
+.post-list .card,
+.badge[onClick] {
+  cursor: pointer;
+}
+
+/* Styles pour les vignettes de posts */
+.card-title {
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+.card-text {
+  color: inherit;
+  opacity: 0.8;
+}
+
+/* TODO: Exercice 3 - Ajouter des styles spécifiques au mode sombre */
+/* Dark Mode Styles */
+.dark-theme {
+  background-color: #1a1a2e;
+  color: #e0e0e0;
+}
+
+.dark-theme .card {
+  background-color: #16213e;
+  color: #e0e0e0;
+  border-color: #0f3460;
+}
+
+.dark-theme .card-title {
+  color: #e94560;
+}
+
+.dark-theme .card-text {
+  color: #c4c4c4;
+}
+
+.dark-theme .bg-secondary {
+  background-color: #0f3460 !important;
+}
+
+.dark-theme .alert-info {
+  background-color: #0f3460;
+  color: #e0e0e0;
+  border-color: #e94560;
+}
+
+.dark-theme .alert-danger {
+  background-color: #2d1b1b;
+  color: #ff6b6b;
+  border-color: #e94560;
+}
+
+.dark-theme .border-bottom {
+  border-bottom-color: #0f3460 !important;
+}
+
+.dark-theme .border-top {
+  border-top-color: #0f3460 !important;
+}
+
+.dark-theme .form-control {
+  background-color: #16213e;
+  color: #e0e0e0;
+  border-color: #0f3460;
+}
+
+.dark-theme .form-control:focus {
+  background-color: #1a1a2e;
+  color: #e0e0e0;
+  border-color: #e94560;
+}
+
+.dark-theme .form-control::placeholder {
+  color: #888;
+}
+
+.dark-theme .btn-primary {
+  background-color: #e94560;
+  border-color: #e94560;
+}
+
+.dark-theme .btn-primary:hover {
+  background-color: #c73e56;
+  border-color: #c73e56;
+}
+
+.dark-theme .btn-outline-secondary {
+  color: #e0e0e0;
+  border-color: #0f3460;
+}
+
+.dark-theme .btn-outline-secondary:hover {
+  background-color: #0f3460;
+  color: #e0e0e0;
+}
+
+.dark-theme .text-muted {
+  color: #a0a0a0 !important;
+}
+
+.dark-theme footer {
+  color: #888;
+}
